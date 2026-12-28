@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="www.linkedin.com/in/omar-yanz" target="_blank">
+  <a href="https://www.linkedin.com/in/omar-yanz" target="_blank">
     <img src="https://github.com/user-attachments/assets/f1eb9c74-9349-444c-8595-4f0f1535924e" alt="Full Stack Java Developer Jr." width="100%" />
   </a>
 </div>
